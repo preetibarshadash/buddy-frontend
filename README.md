@@ -1,4 +1,4 @@
-# Buddy: Socratic DSA Tutor (Interface)
+# Buddy: Socratic DSA Companion (Interface)
 
 The browser-based interface for the Buddy Socratic Tutor. This Chrome Extension integrates directly into your coding workflow on LeetCode and GeeksforGeeks.
 
