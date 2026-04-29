@@ -31,6 +31,6 @@ The browser-based interface for the Buddy Socratic Tutor. This Chrome Extension 
 
 ## Author
 **Preetibarsha Dash**
-* Software Engineering
+* Software Engineer
 * [LinkedIn](https://www.linkedin.com/in/preetibarsha-dash/)
 * [Portfolio](https://preetibarshadash.github.io/portfolio/)
