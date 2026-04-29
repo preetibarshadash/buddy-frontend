@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            width: 100%;
+            padding: 15px;
+            font-family: 'Segoe UI', sans-serif;
+            box-sizing: border-box;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #1a73e8;
+            margin-bottom: 5px;
+        }
+
+        button {
+            width: 100%;
+            background: #1a73e8;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        /* The Loading Spinner CSS */
+        .spinner {
+            display: none;
+            width: 24px;
+            height: 24px;
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #1a73e8;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 15px auto;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        #hint-box {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 8px;
+            background: #e8f0fe;
+            display: none;
+            line-height: 1.5;
+            color: #3c4043;
+            border-left: 5px solid #1a73e8;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Buddy</h2>
+        <p style="color: #5f6368; font-size: 0.9rem;">Your Socratic DSA Companion.</p>
+        <button id="ask-buddy">Get a Hint</button>
+        <div id="loader" class="spinner"></div>
+        <div id="hint-box"></div>
+    </div>
+    <script src="sidepanel.js"></script>
+</body>
+
+</html>

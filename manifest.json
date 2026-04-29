@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Buddy: Socratic DSA Tutor",
+  "version": "1.0",
+  "permissions": ["sidePanel", "activeTab", "scripting"],
+  "action": {
+    "default_title": "Click to open Buddy"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "host_permissions": [
+    "http://localhost:8765/*",
+    "https://buddy-51vj.onrender.com/*",
+    "https://leetcode.com/*",
+    "https://www.geeksforgeeks.org/problems/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://leetcode.com/problems/*",
+        "https://www.geeksforgeeks.org/problems/*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}
