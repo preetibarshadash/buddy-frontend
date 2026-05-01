@@ -16,7 +16,8 @@ document.getElementById("ask-buddy").addEventListener("click", async () => {
 
     const backendResponse = await fetch(
       //   "http://localhost:8765/api/buddy/hint",
-      "https://buddy-51vj.onrender.com/api/buddy/hint",
+      "http://15.206.157.122/api/buddy/hint",
+      // "https://buddy-51vj.onrender.com/api/buddy/hint",
       {
         method: "POST",
         headers: { "Content-Type": "text/plain" },
